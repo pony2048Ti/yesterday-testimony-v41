@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>昨日的证词 · 重返未来：1999 同人互动框架</title>
+  <style>
+    @font-face {
+      font-family: "STZhongsongEmbed";
+      src: url("./assets/fonts/stzhongs_subset.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "UTTUSerif";
+      src: url("./assets/fonts/uttu_regular.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "UTTUSerif";
+      src: url("./assets/fonts/uttu_bold.woff2") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "UTTUTypewriter";
+      src: url("./assets/fonts/uttu_typewriter.woff2") format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "CinzelDecorative";
+      src: url("./assets/fonts/cinzel_decorative.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "PlayfairDisplay";
+      src: url("./assets/fonts/playfair_display.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+  <script type="module" crossorigin src="./assets/index-CLwfKkKz.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BonYx1rA.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <main id="viewportFrame" class="viewport-frame">
+      <section id="hubRoot" class="scene-layer" aria-label="活动大厅"></section>
+      <section id="mapRoot" class="scene-layer" aria-label="互动大地图" hidden></section>
+      <section id="storyRoot" class="scene-layer" aria-label="剧情剧场" hidden></section>
+      <div id="dossierRoot" class="modal-layer" hidden></div>
+      <div id="toastBanner" class="toast-banner" role="status" aria-live="polite"></div>
+    </main>
+    <div id="debugRoot" class="debug-layer"></div>
+  </div>
+
+  <script src="./libs/live2dcubismcore.min.js"></script>
+  <script src="./libs/pixi.min.js"></script>
+  <script src="./libs/cubism4.min.js"></script>
+</body>
+</html>

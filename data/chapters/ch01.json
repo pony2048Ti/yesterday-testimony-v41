@@ -1,0 +1,3417 @@
+{
+  "title": "第一节 · 没有返程票的旅客",
+  "pageTitle": "昨日的证词 · 第一节：没有返程票的旅客",
+  "chapterCode": "EP · 01　/　The Unreturned Ticket",
+  "subtitle": "倘若搭错了船，旅费由谁来付？",
+  "openingCard": {
+    "chapterLabel": "第一节",
+    "titleImage": "stage/title_ch01",
+    "titleEn": "The Unreturned Ticket",
+    "titleZh": "没有返程票的旅客",
+    "bgImage": "stage/title_damask_bg",
+    "sfx": "sfx/chapter_open",
+    "durationMs": 5600
+  },
+  "endMessage": "第一节正文播放完毕 · 可于下方翻阅本节解锁小径与调查案卷",
+  "skipMessage": "已跳至第一节结尾",
+  "bgmMeta": {
+    "bgm/calm": {
+      "title": "Yesterday, Today, Tomorrow",
+      "subtitle": "维多利亚列车 · 启程闲谈"
+    },
+    "bgm/heitonghua_4_1": {
+      "title": "From the Forest Grim",
+      "subtitle": "佩施塔主题 · 斯佩萨特旧账"
+    },
+    "bgm/theme_4_1": {
+      "title": "A Death at Romenel Manor",
+      "subtitle": "雾锁多佛尔 · 停航奇案"
+    },
+    "bgm/strangecrime": {
+      "title": "The Great Murder Mystery",
+      "subtitle": "红砖四号仓 · 现场勘查"
+    }
+  },
+  "frames": [
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "蒸汽机车吐出一团灰白的煤烟，车厢顶部的黄铜油灯随之晃了晃。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/ev_item_316001",
+      "speaker": "",
+      "text": "伊芙琳将车票收进马甲口袋，扶正头顶那只墨绿色高顶礼帽。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/ev_item_316001",
+      "speaker": "",
+      "text": "三天前她照诺克福德奶奶的针法亲自缝拢帽圈，帽檐上别着单片眼镜、便签纸与半张辣酱配方。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "她轻敲毡顶，在车厢微晃的节奏里颇为满意。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_diantou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "尺寸完全合适。即便列车再颠簸十英里，它也不会失礼地跌进对面乘客的红茶杯里。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f004"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "对面的佩施塔合上诗集，指尖停在第一百四十二页的羽毛书签旁。她穿了身深灰旅行大衣，宽檐帽前垂着薄黑纱。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "在伦敦报纸上，“玛利亚·冯·文特塔尔”几天前已葬身卡姆登镇雨夜的草坪；此刻乘车南下的，只是一名叫佩施塔的德语译员。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔隔纱望来，语调平稳。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_kaixin",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "如果你希望它在海风里也保持体面，登船前最好把那根手杖收进行李箱。我想，海鸥多半不会欣赏鸟眼椒与龙涎香。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_kaixin",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f008"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/ev_item_316002",
+      "speaker": "",
+      "text": "伊芙琳竖起黄铜手杖，顶端红白螺旋糖球微微反光。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/ev_item_316002",
+      "speaker": "伊芙琳",
+      "text": "这可不是取悦海鸥用的，佩施塔小姐。两颗鸟眼椒配半盎司薄荷糖油，足以防止大脑沦为塞满马毛的软垫。至于那一万英镑的预算，我正在克制地支配——二等车厢，不买站台上的甜松饼。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f010"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "话音刚落，车厢空荡荡的窗角那头仿佛冷不丁响起一阵玻璃瓶磕碰的叮当声——",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "外人既看不见也听不见，唯有伊芙琳自己的脑海里，七嘴八舌的声音又挤进了话头：",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "瓶瓶罐罐",
+      "text": "真寒酸！站台上的松饼闻起来像发酸的浆糊，连块像样的糖果都没有！",
+      "head": "stage/657301",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f013"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "谜题之王",
+      "text": "何必真跑到美因河畔翻旧账？十年前的线索早烂进泥里了。",
+      "head": "stage/657101",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f014"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "谜题之王",
+      "text": "依我看，凶手八成就是她那心狠手辣的继母——直接抓人多省事！",
+      "head": "stage/657101",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f015"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "谜题之王",
+      "text": "这种探案到头来不还得靠我？十次里面我只会错六次！",
+      "head": "stage/657101",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f016"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "瓶瓶罐罐",
+      "text": "对对对！把人名扔进他铁肚子里消化，快吃颗糖歇着吧！",
+      "head": "stage/657301",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f017"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳偏过头，对着空无一人的窗角压低嗓音回嘴。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_pijuan",
+          "motion": "b_yaotou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_huanghu",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "……嘘，安静些！面包不用你们评价，我更用不着一只十次错六次的八爪铁蜘蛛来替我押无辜的人上绞刑架。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_huanghu",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f019"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "对面的佩施塔理平黑纱，顺着她的视线瞥了眼空荡荡的窗角。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_huanghu",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "又在和自己说话了，伊芙琳小姐？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_huanghu",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f021"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳耸耸肩，灰紫色眼珠重新收拢焦点。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_yaotou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "一点无害的脑内噪音，旁人听不见的，请不必挂心。顺便说一句，离开前我去看过诺克福德奶奶了。隔壁的先生答应收钱照看她，柯林斯先生也该收到我的告别信了。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/calm",
+      "voice": "voice/ch01/f023"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "列车穿过肯特郡，海峡潮气爬上窗玻璃。佩施塔左手隔着大衣外袋，指尖轻按过行囊内的布包——",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "一、二、三、四，四只手工缝制的布偶和冰凉的玻璃眼珠都在；另有三个看不见的孩子，也没有掉队。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "在贴身的暗袋里，还躺着那颗浸泡过未知持久神秘术、历时两年仍鲜红不腐的毒苹果。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "她压低声音开口。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "伊芙琳小姐，我在‘遗言’中只托你告诉艾比我很快回去。为什么你擅自改成了三个月？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_yaotou"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f028"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳把下巴搁在手杖铜环上。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "为了防止苏格兰场的绅士们顺着小姑娘的口信，把你重新请回绞刑架旁——虽然‘水巷案’怎么看都算正当防卫。十岁孩子的记性惊人地好。三个月，不多不少，足够我们先去你的故乡摸清十年前的底细。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f030"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔微微颔首，望向窗外掠过的灰绿田野。片刻后，她从皮包里取出一只绑着麻绳的硬纸夹，抽出最上方几张泛黄的德语剪报与地契抄本，放到小桌中央。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔声音平静而克制，像在陈述一件别人的往事。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "既然踏上了去巴伐利亚的路，有件事我应该提前向你说明清楚。文特塔尔家住在美因河畔、斯佩萨特山麓一带，世代守着几处林场与矿地。我母亲原本是英格兰的神秘学家，嫁过去之后生下了我。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f033"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "她的指尖停在一张绘着森林猎场轮廓的旧地图边。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "十年前——一八六一年，父亲远征在外，我当时只有八岁。继母为了替她日后的儿子腾出继承权，买通了以雷蒙内尔为首的一批跨国凶手，在林子里开枪杀了我母亲，对外报称野兽袭击。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f035"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳安静下来，手里转着黄铜手杖没插话，只在听到“一八六一年”那个年份时，眉梢几不可察地顿了一瞬。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "母亲死后，继母把我关进偏屋整整八年，全靠老女仆安娜和在炭窑打零工的女孩芭芭拉从门缝接济一点煤炭和面包活下来。那时她终于打算斩草除根，塞给我那几颗浸了毒术的红苹果，又派猎人队长进林子追杀。多亏从前受过母亲恩惠的老猎人舒尔茨出手相救，我才留下一条命逃来伦敦。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f037"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳拿手杖轻敲小桌。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "所以现在我们手上有恩佐、有雷蒙内尔，还差在德国这头亲手把钱和指令递出去的人。你不打算拿着那柄大猎刀直接夜闯庄园、一刀了结吗？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f039"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔抬起灰蓝色眼眸，黑纱下的面容冷冽如石。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_shengqi",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "私情和公正是有区别的，伊芙琳小姐。我从来没有原谅过他们。但肆意的私刑只会把活下来的人变成另一个继母。既然有十年前的旧账、活着的证人、还有那颗未腐的苹果，我要的是把当年所有合谋者一并送上法庭。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_shengqi",
+          "motion": "b_yaotou"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f041"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳咧嘴笑起来。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_diantou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "非常体面的委托原则。另外请放心，在巴伐利亚，我既没有见过叫玛利亚的家庭教师，也不知道‘水巷案’半个字——你就是我在法兰克福临时聘来的德语翻译，佩施塔小姐。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_kaixin",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f043"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔将剪报仔细收好。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "伦敦·火车站 → 驶向多佛尔的列车",
+      "background": "stage/scene_01_train",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "多谢。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/heitonghua_4_1",
+      "voice": "voice/ch01/f045"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "上午十点刚过，多佛尔的白崖裹进了咸涩浓雾。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "赶到东码头栈桥时，原定十一点半驶往加来的蒸汽渡轮仍泊在岸边。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "售票亭前排起焦躁的长队，木牌上的船期被黑粉笔划掉，改写成“待通知”。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳踮脚点点木牌。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "难道今天的海风已经大到足以让蒸汽船熄火了吗？还是海峡底下冒出了一头爱啃煤块的海洋魔精？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f050"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "交班工人",
+      "text": "海怪倒是没有，小姐。不过红砖四号仓库一小时前出了桩大麻烦——他们在里面发现了一具尸体。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f051"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "肩搭灰麻布巾的交班工人刚从货棚出来，朝东侧仓库群一指。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "交班工人",
+      "text": "今早港务主管收到一道‘暂缓放行’的书面通知，把四号仓那批准备发往欧陆的货全扣下了。九点半过后主管只好亲自开门复检，一掀铁架车上的油帆布罩便发现了死者。警察刚拉起警戒线，连渡轮行李都要等着清点。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f053"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔翻阅船期表的手指停住了，没立刻搭话。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳的眼睛却像擦亮的镜片般定住。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "上了锁的仓库里发现尸体？是水手，还是海关书吏？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f056"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "工人压低声音，朝售票亭边两名文书偏偏头。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "交班工人",
+      "text": "听说是个准备乘船回欧陆的德国先生，姓韦伯，似乎是位医生。昨天下午还有人看见他在港务代办处打听十年前的老货账，嘴里反复念着个美因河畔的地名……‘文特——文特塔尔’？请原谅，德语发音对我们英国人的舌头实在太艰难了，他念起来就像在咬一颗冻硬的核桃。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f058"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔指尖微微一紧，抵住袋里那枚冰凉的玻璃眼珠。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": true,
+          "slot": "center",
+          "focus": true,
+          "expression": "e_chijing",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "文特塔尔——这个在伦敦已经入土的姓氏，此刻却从一个死在海峡港口的德国医生口中，借英国工人的发音重新落进耳畔。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": true,
+          "slot": "center",
+          "focus": true,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳侧过半步挡住旁人视线，微笑着递过两枚便士。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "多谢您的消息，先生。依您看，傍晚前渡轮还有希望起锚吗？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f062"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "工人接过便士，压低话音继续指路。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "交班工人",
+      "text": "说老实话，小姐，我也不敢替港口担保。四号仓归管理员布里格斯照看，商务代理是霍夫曼先生。两位若想打听船期，去东侧找值班警官最妥当——只是请别往公共浴室和清洗间那条窄道挤，今早满地积水。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f064"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "他点点头，顺木梯走去交接班次。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "公共浴室，清洗间，红砖四号仓库。看来渡轮暂时不会拉响汽笛了，佩施塔小姐。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f066"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔声音压在黑纱底下，平稳而冷冽。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_shengqi",
+          "motion": "b_yaotou"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "而且韦伯医生临死前提起了我父亲的姓氏。在弄清他究竟打听过什么之前，我不打算登上那艘船。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_shengqi",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f068"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳轻敲地面。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_diantou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东码头栈桥",
+      "background": "stage/scene_02_dover_pier",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "相当合理的判断。幸好根特督察签发的协查证明还躺在口袋里，省去了和看门人讨价还价的麻烦。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/theme_4_1",
+      "voice": "voice/ch01/f070"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "核验过函件后，多佛尔值班警官掀开麻绳，在警方陪同下允许两人入内查看。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "东港这一角隔着院落与窄道分布着三栋屋子：靠街市一侧是门窗紧闭的海港街区公共浴室；",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "隔着西侧运煤窄道，是航运代理商行租用的低矮石砌清洗间，壁外堆着木桶与水槽；",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "正前方则是高大阴冷的红砖四号仓库。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "仓库内飘着生麻绳、松木板与盐霜的气味，高处气窗漏下几道天光，地面铺着干爽的青石板，屋顶也没有半点漏水痕迹。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "出口货区旁，穿灰格纹西装的代理人霍夫曼正焦急地向警官说明情况；账桌后站着驼背的管理员布里格斯，攥紧一串沉铁钥匙。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "霍夫曼转身礼貌颔首，眼神在黑纱上顿了一瞬。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "霍夫曼",
+      "text": "警官先生，所有单据都摊在桌上了。恕我冒昧，这两位女士是——？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f078"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "警官简短挡过，指向西墙侧的白粉笔线。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "值班警官",
+      "text": "伦敦来的侦探，受苏格兰场协查函许可协助查验。死者韦伯，德国籍医生。今早九点半刚过，港务主管按暂缓放行通知开门复检，掀开西墙边那台大铁车的帆布，便发现了他。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f080"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔先沿橡木大门的门闩、锁芯与门槛扫视一周，才望向西墙边那架笨重的铁木推车。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "那是一台带铁轮的返修周转架，侧梁印着白色编号“RET-19”。这类铁架车连空架都沉重异常，常年拉着湿泥铁件在码头和船厂之间转运，原本也排在今早发往对岸修补的待运清单里，上方覆着深灰涂油帆布罩，半边已被警员掀开搭在顶梁上。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "警官指指帆布边缘。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "值班警官",
+      "text": "就在下面发现的。韦伯先生倒在遮盖范围内，帆布内侧有刚蹭上的湿痕。他呢大衣、袖口和裤脚全都湿透了，可仓库屋顶没有漏雨，地面也是干的。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f084"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳戴上单片眼镜，蹲在铁皮证物盘旁。她拧开手杖顶端的糖球咬碎一颗辛辣硬糖，语速陡然加快。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_chitang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_01_evidence_tray",
+      "speaker": "",
+      "text": "她用银镊子夹起几片死者衣褶与袖口间的深蓝色玻璃碎片。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_01_evidence_tray",
+      "speaker": "伊芙琳",
+      "text": "湿大衣、湿帆布，还有这些碎片——断面颇厚，弧度微弯，既不像普通白玻璃窗，也不像棕绿啤酒瓶……药瓶？还是某种蓝玻璃灯罩？",
+      "head": "stage/316011",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f087"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔在三步外提醒。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "伊芙琳小姐。先看门锁与货数。警官先生，昨晚仓库是如何上锁的？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f089"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "警官摇头指向布里格斯。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "值班警官",
+      "text": "这正是蹊跷的地方。四号仓只有两把钥匙，布里格斯先生一把，霍夫曼先生一把。高窗钉着铁栅栏，昨夜锁门到今早开门前，锁芯和门闩没有任何撬动或闯入的痕迹。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f091"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "布里格斯举起铁钥匙，嗓音发颤。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "布里格斯",
+      "text": "我向上帝发誓，警官，还有两位女士！周三傍晚我逐一点过人数，确认所有干活的工人都走光了，这才从外面锁门挂闩！里面那些出口货箱全都钉着，可锁门时屋里绝对没有第二个喘气的人！",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f093"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔走去数过贴白封条的松木出口箱——正好四十二只。回到账桌前，她垂眸审视靠墙挂着的黑石板计数牌。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳也凑过来，伸食指顺着石板粉笔道点过去。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "四竖加一斜杠，八组整，再加两道——四十二只出口木箱。可横线底下为什么还单画着一个带圆圈的记号？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f096"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "她倒数一遍。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "一共四十三个记号。底下这个画了圈、标着‘西墙侧’的——不正是那台带帆布罩的大铁车吗？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f098"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "霍夫曼保持微笑走近，理了理袖口。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "霍夫曼",
+      "text": "小姐大概误会了港口的小黑板。四十二只木箱才是今天要装船的货；横线下面那一道，不过是昨晚闭仓前顺手记上去的一笔空单，并没有真货推进来。布里格斯锁门时，仓里当然只有那四十二只木箱。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f100"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "门槛边站着等候领条子的交班工人听见这话，肩头微不可察地缩了一下。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "他盯着靴尖，嘴唇动了动却没敢反驳，临出门前悄悄往西墙侧的 RET-19 铁架推车瞥了一眼。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔记下那一瞥，转眼落在木板钉着的《暂缓放行书面通知》上。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "港务局蓝色圆章写明：接获核查申请，周四清晨起运的四号仓货物一律暂缓放行。不过制式执行单上只印着受理编号，并没有写明提出申请的究竟是谁。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳拿手杖轻叩木板。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "多巧的时机。代理人先生咬定横线底下没真货，管理员发誓锁门时屋里没活人，偏巧天亮前来了这纸通知，把清晨本该直接装船拉走的货物和铁架车留在了原地。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f106"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "没有这份通知，天一亮它就会被拉上驳船离港，谁也不会特地去掀开那层湿漉漉的油帆布。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f107"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_01_evidence_tray",
+      "speaker": "",
+      "text": "伊芙琳捏起证物盘里挂着牛皮纸签的十四号黄铜钥匙，朝门外海雾偏偏头。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/strangecrime"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·红砖四号仓库",
+      "background": "stage/scene_03_warehouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_01_evidence_tray",
+      "speaker": "伊芙琳",
+      "text": "一张不打算给人掀开的床单，偏偏替没买返程票的旅客留在了站台上。走吧，佩施塔小姐。这间干燥的屋子里既没有泡透大衣的水池，也没有碎裂的蓝玻璃——我们先去拜访十四号钥匙的主人。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/strangecrime",
+      "voice": "voice/ch01/f109"
+    }
+  ],
+  "extras": [
+    {
+      "id": "p01",
+      "label": "小径 P01 · 一便士的新闻",
+      "eyebrow": "小径 P01 · 阅读剪报",
+      "title": "一便士的新闻",
+      "meta": "多佛尔东港航运简讯（1871年7月13日 · 地方早报角栏）",
+      "image": "stage/trail_p01_news",
+      "blocks": [
+        {
+          "heading": "说明",
+          "text": "今日航船的班次略有变动。"
+        },
+        {
+          "heading": "剪报正文",
+          "text": "致所有尊贵的过峡旅客及各商行代表："
+        },
+        {
+          "text": "受例行海关账目核对及港务暂缓放行通知影响，今日清晨原定于东码头泊位装运的部分杂货班次已临时取消，驶往加来的早班蒸汽客轮也随之延后检票！多佛尔警方今晨应港务主管请求，在红砖四号仓库周边拉起了警戒线并展开常规调查，但很遗憾，截至发稿为止，警方未向本报透露任何进一步的消息。"
+        },
+        {
+          "text": "目前码头上流传着不少关于四号仓库货品错漏或工人失足意外的流言，但本报必须郑重提醒诸位热心市民：千万不要轻信港口酒馆里的无端猜测，请耐心在候船室等候通知，并看好随身的行李包裹。另据港务局告示，海港街区的公共浴室及仓库西侧的租用清洗间均不在本次封锁范围之内，往来商户仍可照常使用。"
+        }
+      ]
+    },
+    {
+      "id": "p02",
+      "label": "小径 P02 · 两位制帽匠",
+      "eyebrow": "小径 P02 · 查看票根",
+      "title": "两位制帽匠",
+      "meta": "一顶礼帽，几张车票，还有一万英镑的委托",
+      "image": "stage/ev_item_316001",
+      "blocks": [
+        {
+          "heading": "东南铁路二等车票背面的铅笔涂鸦与零碎记录",
+          "text": "车票背面用极细的铅笔写着一串东倒西歪的数字："
+        },
+        {
+          "text": "伦敦至多佛尔二等车票两张（含行李超重费）——共计二十一先令六便士。\n辣椒粉补给（备选方案：黑胡椒或肉豆蔻）——六便士。\n剩余委托经费：九千九百九十八镑十八先令整（特别注明：原本差点在站台买下一块硬得足以当成凶器使用的姜饼，经过严肃的理智斗争后放弃了，故记零便士）。"
+        },
+        {
+          "heading": "车票边缘的闲谈（数字旁画了一只长着八条细腿的小章鱼）",
+          "text": "“说老实话，佩施塔小姐，诺克福德奶奶从前教我熨烫帽檐时总说，真正体面的帽子既不该被风刮进泰晤士河，也不该压疼客人的太阳穴。等从德国回来，请务必允许我替你量一量头围。总戴着这顶缀满黑纱的旅行帽，未免太像准备去参加哪位熟人的葬礼了。”"
+        },
+        {
+          "text": "“我从自己的葬礼里走出来还没有几天，伊芙琳小姐。”"
+        },
+        {
+          "text": "“啊——这倒提醒我了。那下次我替你换一条墨绿色或者鹅黄色的缎带，你看怎么样？”"
+        }
+      ]
+    },
+    {
+      "id": "dossiers",
+      "label": "调查案卷 · D01 / D02",
+      "eyebrow": "调查案卷 · 阶段一《岸上来客》",
+      "title": "第一节更新归档",
+      "meta": "仅记录当前已观察事实、证人主张、当前假说与已排除解释",
+      "image": "",
+      "blocks": [
+        {
+          "heading": "案卷 D01 · 港区示意（阶段一）",
+          "text": "【已观察事实】\n1. 多佛尔东港此角分布着三栋独立建筑：海港街区公共浴室（靠街市一侧）、商行租用清洗间（红砖四号仓库西侧窄道旁）、红砖四号仓库（地面干爽、屋顶无漏水）。\n2. 仓库西墙侧停有一台编号 RET-19 的带轮重型返修铁架推车，平时常拉湿泥铁件，上方罩着深灰涂油帆布。\n3. 死者德国医生韦伯于周四清晨在 RET-19 帆布遮盖下被发现，大衣、袖口与裤脚湿透，帆布内侧有新蹭上的湿痕。\n4. 随身遗物与衣褶内检出数片边缘锋利的深蓝色玻璃碎片，以及一把挂牌的十四号黄铜钥匙。\n\n【证人主张】\n· 交班工人称昨天下午曾见韦伯医生在港务代办处打听十年前的旧账，并反复念叨美因河畔的地名（“文特塔尔”）。\n\n【当前假说】\n· 死者遇险湿衣的地点不在干燥的红砖四号仓库内，需追查十四号钥匙与蓝色玻璃碎片的去向，并查清他为何追问“文特塔尔”。\n\n【已排除解释】\n· 暂无。"
+        },
+        {
+          "heading": "案卷 D02 · 货单、计数与停运记录（阶段一）",
+          "text": "【已观察事实】\n1. 出口货区已钉箱清点的出口货箱共 42 只。\n2. 仓库黑石板计数牌上共画有 43 个记号：42 个对应出口货箱，横线下方另有 1 个画了圆圈的记号，标明放在收货区西墙侧（对应 RET-19 铁架推车）。\n3. 仓库共有两把大门钥匙，分别由管理员布里格斯与代理人霍夫曼保管；周三傍晚锁门至周四清晨开门之间，门锁无撬动痕迹。\n4. 港务局清晨送达一份《暂缓放行书面通知》，把本应装船起运的货物及铁架车全部扣在了岸上，制式通知上仅印受理编号，未写明申请人姓名。\n\n【证人主张】\n· 管理员布里格斯发誓周三傍晚清点过工人全部离开后才锁门，门锁完好。\n· 代理人霍夫曼坚称横线下方第 43 个记号只是“空单记账，昨晚没有新东西推进仓里”；但交班工人听后神色异常并偷瞄 RET-19。\n\n【当前假说】\n· 暂缓放行通知意外拦住了清晨本该装船的周转铁车，才令 RET-19 帆布下的遗体暴露。\n\n【已排除解释】\n· 暂无。"
+        }
+      ]
+    }
+  ]
+}

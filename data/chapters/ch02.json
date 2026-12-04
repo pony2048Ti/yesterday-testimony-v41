@@ -1,0 +1,2808 @@
+{
+  "title": "第二节 · 十四号钥匙",
+  "pageTitle": "昨日的证词 · 第二节：十四号钥匙",
+  "chapterCode": "EP · 02　/　Key No. 14",
+  "subtitle": "调查费用：浴资两份，手帕另计。",
+  "endMessage": "第二节正文播放完毕 · 可于下方翻阅本节解锁小径与调查案卷",
+  "skipMessage": "已跳至第二节结尾",
+  "bgmMeta": {
+    "bgm/narrate_1_5": {
+      "title": "Intermission",
+      "subtitle": "雾巷寻证 · 海港公共浴室"
+    },
+    "bgm/mystery_1_7": {
+      "title": "Thoughts of Atonality",
+      "subtitle": "停用清洗间 · 蓝玻璃与冷水迷局"
+    },
+    "bgm/serious": {
+      "title": "Serious",
+      "subtitle": "货棚审讯 · 十年旧账与停航反转"
+    }
+  },
+  "frames": [
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "走出红砖四号仓库前，值班警官移交来一只棉布袋，里面装着清晨从韦伯大衣内袋翻出的随身物件：",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_01_evidence_tray",
+      "speaker": "",
+      "text": "除了系着牛皮纸签的十四号黄铜钥匙，还有一方叠得整齐的象牙白细亚麻手帕。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_01_evidence_tray",
+      "speaker": "",
+      "text": "手帕质地潮冷，边角以深蓝细线绣着两个花体字母：“E.H.”。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "穿过飘着海雾的窄道，街市一侧便是嵌着白瓷铭牌的公共浴室。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳拿手杖挑开风衣带子，把手帕迎光举起。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "‘E.H.’——您瞧这针脚多工整，佩施塔小姐。埃德蒙·哈德威克？抑或伊丽莎白·赫特福德？听起来正像哪位只肯留姓名缩写、与德国医生密谈的中间人。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f005"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔隔纱扫过织纹，指尖轻捻布角。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "亚麻支数偏粗，锁边也是成批机缝样式，不像私人订制织物。问过柜台便知。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_yaotou"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f007"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "推开橡木门扉，湿热暖雾扑面而来。两侧立着深色做旧橡木隔间，黄铜壁灯在雾里晕开柔和光圈；",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "高处半圆气窗嵌着普通磨砂白玻璃，没有半片深蓝色玻璃。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "柜台后堆着几摞白亚麻毛巾，女店主正低头擦拭眼镜。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_02_eh_handkerchief_key",
+      "speaker": "",
+      "text": "伊芙琳将十四号黄铜钥匙与潮冷手帕搁在柜台上。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_02_eh_handkerchief_key",
+      "speaker": "伊芙琳",
+      "text": "下午好，夫人。这两件物件，是否出自贵店？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f012"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "女店主仅垂眸一瞥，便伸指点向角标，语气坦率得近乎扫兴。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "埃莉诺·霍尔",
+      "text": "铜钥匙属于走廊尽头的十四号单间。至于‘E.H.’，正是我自己的名字——埃莉诺·霍尔。码头客商粗心，洗衣女工为防巾帕与邻街旅舍混洗，每方都绣了我的缩写。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f014"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳眨眨灰紫眼珠，摊开双手。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_pijuan",
+          "motion": "b_yaotou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "好吧，神秘的‘哈德威克先生’刚被洗衣房拆了台。这么说，韦伯医生曾来此沐浴？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_kaixin",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f016"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "埃莉诺翻开厚重账簿，指尖停在周二页。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "埃莉诺·霍尔",
+      "text": "周二傍晚来过。一位操德国口音的绅士，带着四号仓驼背管理员布里格斯。两人合租十四号单间，付了两份浴资。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f018"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔上前半步。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_chijing",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "周二傍晚？他们待了多久？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f020"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_02_eh_handkerchief_key",
+      "speaker": "",
+      "text": "埃莉诺取出两枚旧木浴牌。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_02_eh_handkerchief_key",
+      "speaker": "埃莉诺·霍尔",
+      "text": "怪就怪在这里。伙计收拾时，木桶热水连半桶都没放满，毛巾也几乎未湿。两位像只是借着蒸汽与木门隔音翻看旧账册，不到十分钟便各自离开，顺手拿走了钥匙与手帕。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f022"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳望向廊底十四号单间：桶壁干燥，铜管规整，高窗全是磨砂白玻璃。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "既没有深蓝玻璃罩，也没有让人泡透大衣的水池——连澡都没洗成。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_yaotou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f024"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔收回视线。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "不错。这里只是碰头核账的地方，并非遇险现场。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f026"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "埃莉诺干脆地摊开掌心。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "埃莉诺·霍尔",
+      "text": "警方暂留证物我不敢强讨——不过配锁押金、手帕折损连带查账工时，合共三先令六便士。伦敦来的女士总不会短少吧？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f028"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳数出零钱放进她掌心，捏起帽檐票根默算。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_pijuan",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/narrate_1_5"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·海港街区公共浴室",
+      "locationEn": "DOVER · HARBOUR STREET BATHHOUSE",
+      "background": "stage/scene_04_bathhouse",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "自然不会，夫人。九千九百九十八镑十四先令六便士……很好，佩施塔小姐，连票根边角都得省着记账。多谢款待，霍尔夫人——尽管您一滴热水也没卖给我们。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_diantou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_kaixin",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/narrate_1_5",
+      "voice": "voice/ch02/f030"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "离开浴室，两人在值班警官陪同下重返东港，绕过四号仓西侧运煤窄道，停在航运代理商行租用的低矮石砌清洗间门外。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "木门旁斜挂着一块旧告示牌，白纸上印着本周签发的停用待修告示，落款签着代理人霍夫曼的名字。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "门框外侧与近门石壁上，留着几道湿泥滑痕及仓促拍门求助擦出的灰白印迹。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "警官推开沉重木门。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "值班警官",
+      "text": "昨夜至今晨，商行从未报过此处出事。今早地方早报仍写着清洗间照常运转。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f035"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "寒气顺着青石板漫上来。石室里架着木桶与深石水槽，角落里还堆着几条油布和备用的推车轮箍；",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "高处铁栅小窗透进冷雾天光，坑洼地面积着一汪汪冷积水，锈蚀铁管贴着石壁绕过墙顶，黄铜水阀紧闭。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "近门石壁上，一只厚重的深蓝色玻璃灯罩破开锋利的锯齿状缺口，下方水洼边散落着深钴蓝色碎屑。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳跨过积水，戴上单片眼镜，从证物袋取出自韦伯大衣褶皱间检出的蓝玻璃碎片，小心贴近墙上灯罩残缘。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "总算找见相配的颜色了。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_diantou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f040"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "stage/prop_01_evidence_tray",
+      "speaker": "",
+      "text": "弧度微弯、断面厚实，参差裂口在冷光下彼此咬合——严丝合缝，连一丝缝隙也未留出。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": false
+        },
+        "perchta": {
+          "show": false
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳直起身。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "物理断面完全吻合。衣物湿透、蓝玻璃碎裂、门外还有拍门求救擦痕——韦伯医生遇险的地点正是这间停用的清洗间。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f043"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "说完，她拧开手杖拧出一颗辛辣薄荷糖咬碎，借那股冲鼻的凉意俯身凑近门框内侧。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_chitang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "湿冷青石与铁门栓交界处，单片眼镜蓦地照出一圈几乎被潮气冲散的灰白刻痕——残余的一点微弱波动顺着石缝散开，像张刚烧尽的符纸余烬。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "她刚眯起眼，脑海里已经叮叮当当地吵成了一锅粥：",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "谜题之王",
+      "text": "瞧见没有！术阵！墙根边上摆着术阵！",
+      "head": "stage/657101",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f047"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "谜题之王",
+      "text": "这哪是什么码头拌嘴，肯定是有神秘学家在这屋里设阵谋杀！",
+      "head": "stage/657101",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f048"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "瓶瓶罐罐",
+      "text": "就是就是！屋里闹鬼啦，说不定就是刚才那个笑嘻嘻的浴室老板娘！",
+      "head": "stage/657301",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f049"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "谜题之王",
+      "text": "听我的，直接顺着神秘术抓人！这种探案到头来不还得靠我？",
+      "head": "stage/657101",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f050"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "谜题之王",
+      "text": "快把碎玻璃喂进我肚子里，答案马上就出来！",
+      "head": "stage/657101",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f051"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳对着空气偏偏头，压低嗓音哼了一声。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_pijuan",
+          "motion": "b_yaotou"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_huanghu",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "……闭嘴！别拿‘十次错六次’的懒人套路来哄我。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_pijuan",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_huanghu",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f053"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "一旁的值班警官愣了愣。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "值班警官",
+      "text": "伊芙琳小姐，您在同谁说话？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f055"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳摆摆手，伸出两根戴着手套的指尖轻轻拂过蓝玻璃缺口边缘一处发白的硬磕碰崩点，灰紫色眼珠亮得锐利。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "哦，没什么，警官先生，只是把疑问念出了声。您瞧这缺口——术阵可不会在厚玻璃上敲出这种铁器砸出来的崩点。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_renzhen",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f057"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔缓步走近门框，垂眸凝视那圈极淡的灰白刻痕，左手隔着大衣外袋轻按过一只布偶，星灵感的微弱共鸣只停了一瞬便散开。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "伊芙琳小姐说得不错。这并非致命术式，只是一道最粗浅的隔音术阵——多半是挂了件廉价的小型神秘学遮音物在门内，撑不过半小时便会耗尽消散。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f059"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳敲了敲手杖，眼里藏着压不住的笃定——这一回，她自己的直觉与眼前的物证严丝合缝地对上了。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "没错！真要杀人，靠的是冷水与钝器，哪用得着画蛇添足贴一道隔音术阵？这恰恰说明凶手生怕屋里的争执和喊救命传到外面窄道去！——可惜呀，按照英国《证物完整性法案》，哪怕这半截隔音术阵确实存在，警方上法庭也拿它当不了铁证，我们还是得靠活人证词和实打实的世俗单据。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f061"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "警官听得连连点头。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "值班警官",
+      "text": "这么说，韦伯医生是在清洗间里先遭了钝击或推搡、挣扎拍门撞碎了蓝色灯罩，随后才……",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_nanguo",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f063"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔冷冷扫过墙角紧闭的黄铜水阀。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_shengqi",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/mystery_1_7"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港西侧租用清洗间",
+      "locationEn": "DOVER · EAST DOCK WASHING HOUSE",
+      "background": "stage/scene_05_washing_house",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "随后有人关紧木门、拧开冷水管阀门，趁他晕厥或无力反抗时任由冰水漫过口鼻。只是问题依然还在：韦伯先生人死在湿透的清洗间，又是怎么在门锁完好、没惊动管理员的情况下，进了干燥的四号仓库？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_shengqi",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/mystery_1_7",
+      "voice": "voice/ch02/f065"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "走出清洗间，货棚外站着接受问询的管理员布里格斯。一见两人拿回来的十四号钥匙与周二浴室账簿摘抄，老人脸色顿时灰败下去。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "布里格斯攥紧粗布帽，声音发颤。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "布里格斯",
+      "text": "是我收了韦伯医生的钱。周日他私下找我，先付了五英镑，说想看仓库柜子底下的几本老货账。他似乎抓住了霍夫曼的把柄，怕打草惊蛇，才约我周二傍晚在浴室里翻看。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f068"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "老货账？德国医生专程跑来英国多佛尔，到底在查霍夫曼经手的哪一笔账？",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_sikao",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f069"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "布里格斯咽了口唾沫。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "布里格斯",
+      "text": "这我哪敢全问清……只记得他拿着一张十年前的旧船单反复核对，上面记着从德国经多佛尔转运英国的一批矿粉和封存药水——账款对不上，霍夫曼这些年也一直在往外倒腾差价，甚至今早准备装船的货箱里恐怕还夹着他动过手脚的私货。韦伯先生看完便说‘两头的线总算接上了’，急着去拦下这趟船再递交查账手续！",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f071"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔黑纱后的目光骤然一凝。十年前、德国经多佛尔转运英国的封存药水与矿粉——那恰恰吻合她母亲遇害、继母手中出现那颗不腐毒苹果的年份。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_chijing",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "布里格斯却只顾着替自己洗脱干系，急慌慌从马甲内袋掏出一张皱巴巴的纸片。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "布里格斯",
+      "text": "警官先生，两位女士！周三傍晚我锁完仓库门便去镇上药房替家人抓药——这张药房收据印着钟点，我当晚绝没回过港口！",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_shengqi",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f074"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔接过收据一瞥，语气未见丝毫松动。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "收据只能证明您在那个钟点去过镇上，遮不住此前的整个下午。手头拮据解释得了您为何收下五英镑，却不能单凭生活清贫就替您撇清嫌疑。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_yaotou"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f076"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "就在此时，派往港务代办处调卷的警员快步赶回，呈上一叠盖着蓝印的公文底单。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "值班警官",
+      "text": "霍夫曼经手的货款确实有很大缺口——而且两位先前在仓库门板见到的那张《暂缓放行书面通知》，我们也从代办处调出了原始申请底单。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f078"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "他将底单压平递到两人面前，申请人一栏露出端正清晰的签名与德国商号授权印记——署着“海因里希·韦伯”。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_diaocha"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_chijing",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "佩施塔低声确认。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_chijing",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "佩施塔",
+      "text": "申请人就是韦伯医生本人。周三下午他在遇险前按正当手续交了停航申请，把整批货和铁架推车全都扣在了岸上，只是公文今早才送到港务主管手里。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_sikao",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f081"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳拿手杖轻叩青石地面，唇角扬起。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "多漂亮的回马枪——霍夫曼指望天亮后货轮照常开船，把一切连人带货送进大海和浓雾；却没料到死者生前亲手递出去的一张普通公文，替警方把真相扣在了码头上。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_tuili"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_kaixin",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f083"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "不远处站着等候核对的交班工人听见“韦伯”两个字，脸色刷地白得像石灰。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_idle",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "他手指死死抠住衣角，下意识朝红砖四号仓库西墙的方向瞄了一眼，嘴唇动了动，却像是顾忌什么似的把话死死咽了回去。这一眼，恰巧落在佩施塔眼底。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": false,
+          "expression": "e_renzhen",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": true,
+          "expression": "e_idle",
+          "motion": "b_waitou"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "",
+      "text": "伊芙琳正了正墨绿色高顶礼帽，转头看向值班警官与佩施塔。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_shouzhang"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_kaixin",
+          "motion": "b_idle"
+        }
+      },
+      "bgm": "bgm/serious"
+    },
+    {
+      "kind": "line",
+      "location": "多佛尔·东港货棚外",
+      "locationEn": "DOVER · OUTSIDE EAST DOCK SHED",
+      "background": "stage/scene_03_port_exterior",
+      "camera": [
+        0,
+        0,
+        1
+      ],
+      "prop": "",
+      "speaker": "伊芙琳",
+      "text": "看来我们离真相只差最后半扇门了。走吧，既然人证、物证，连死人亲手签字的停航通知都凑齐了——现在该去请霍夫曼先生，还有那位一直在躲避眼神的工人先生，把昨天那第 43 件货究竟是怎么推进仓库的，当面说个明白。",
+      "head": "",
+      "actors": {
+        "evelyn": {
+          "show": true,
+          "slot": "left",
+          "focus": true,
+          "expression": "e_deyi",
+          "motion": "b_idle"
+        },
+        "perchta": {
+          "show": true,
+          "slot": "right",
+          "focus": false,
+          "expression": "e_kaixin",
+          "motion": "b_diantou"
+        }
+      },
+      "bgm": "bgm/serious",
+      "voice": "voice/ch02/f087"
+    }
+  ],
+  "extras": [
+    {
+      "id": "p03",
+      "label": "小径 P03 · E.H.",
+      "eyebrow": "小径 P03 · 翻看价目表",
+      "title": "E.H.",
+      "meta": "多佛尔海港街区公共浴室柜台价目表与织物借用须知",
+      "image": "stage/prop_02_eh_handkerchief_key",
+      "blocks": [
+        {
+          "heading": "说明",
+          "text": "洗衣女工的记号比客人名单更经久耐用。"
+        },
+        {
+          "heading": "柜台价目表与织物借用须知",
+          "text": "海港街区公共浴室 · 埃莉诺·霍尔敬告各位来宾：\n单人热浴单间（含木桶注水七分及炭炉恒温）——每位一先令六便士；双人合用同一单间议事或歇脚，无论是否放水淋浴，均按两份浴资计费。\n白亚麻浴巾每条押金六便士，随身细麻手帕每方另计四便士；单间更衣柜黄铜钥匙遗失或带出街区者，按配锁铜料与工费加倍赔付一先令十便士。\n附注：本浴室全部麻布织物边角均由洗衣女工以深蓝棉线绣有店主“E.H.”字样，旨在避免与港口各家旅舍混洗，并非任何商行或秘密社团徽记，不能充作私人信物。"
+        },
+        {
+          "heading": "账簿周二页边朱笔批注",
+          "text": "七月十一日傍晚，十四号单间：操德语口音绅士一名，携港口驼背常客入内。付足两份浴资，水未放满，巾帕未湿，离开时携走十四号钥匙与蓝线手帕一方。注：下次若见那位驼背常客再来沐浴，务必先追讨两先令二便士赔款！"
+        }
+      ]
+    },
+    {
+      "id": "p04",
+      "label": "小径 P04 · 半截隔音术阵",
+      "eyebrow": "小径 P04 · 查看笔记残页",
+      "title": "半截隔音术阵",
+      "meta": "伊芙琳灰纸笔记本上的随手批注（清洗间勘验草记）",
+      "image": "stage/scene_05_washing_house",
+      "blocks": [
+        {
+          "heading": "说明",
+          "text": "有些痕迹抓不住凶手，却能看穿他在怕什么。"
+        },
+        {
+          "heading": "清洗间勘验草记",
+          "text": "一、门框内侧残存的灰白粉迹与极微弱波动：最常见的低阶隔音术阵，约莫靠一只廉价的便携遮音护符撑起，效力最多维持半小时。凶手费事贴这种东西，显然不是为了行凶，而是生怕门里的争执与拍门喊救命传到外面窄道。\n二、蓝色玻璃灯罩缺口：弧度、厚度与死者衣褶碎片严丝合缝，边缘有明显铁器砸击的白灰崩点，绝非术阵震碎。\n三、备注给佩施塔小姐（以及老实巴交的值班警官）：按一八六九年《证物完整性法案》，哪怕我自己能闻出这圈术阵余烬的味道，法庭上也不能拿它当铁证。想要定霍夫曼的罪，必须撬开外面那位知情工人的嘴，再查清铁架车昨晚到底是谁推回四号仓库的！\n（页脚附注：谜题之王今天非说凶手是浴室老板娘，已被口头驳回。另，千万别让佩施塔发现我刚刚差点拿没用完的辣椒粉在石板上擦鞋子。）"
+        }
+      ]
+    },
+    {
+      "id": "dossiers",
+      "label": "调查案卷 · D01–D04",
+      "eyebrow": "调查案卷 · 阶段一《岸上来客》",
+      "title": "第二节更新归档",
+      "meta": "仅记录当前已观察事实、证人主张、当前假说与已排除解释",
+      "image": "",
+      "blocks": [
+        {
+          "heading": "案卷 D01 · 港区示意（阶段一 · 第二节更新）",
+          "text": "【已观察事实】\n1. 海港街区公共浴室：全室采用磨砂白玻璃，并无深蓝色玻璃；确认韦伯与布里格斯曾于周二傍晚合租十四号单间翻看旧账，并非案发或湿衣现场。\n2. 商行租用清洗间：位于四号仓西侧运煤窄道旁，门外挂着霍夫曼签认的停用待修告示，门框与石壁留有湿泥滑痕及拍门求救擦痕；室内满地冷积水，墙上深蓝色玻璃灯罩破损，与韦伯大衣内碎片断面严丝合缝吻合。\n3. 隔音术阵残迹：清洗间门框内侧留有低阶隔音术阵的微弱余波，证明凶手行凶时刻意掩盖屋内动静，但致死原因仍为钝击昏迷后的冷水淹溺。\n4. 红砖四号仓库：地面干燥、屋顶无漏水；西墙侧停放平时常装湿重铁件、罩涂油帆布的重型返修铁架推车 RET-19。\n\n【证人主张】\n· 浴室老板娘埃莉诺·霍尔证实周二傍晚韦伯与布里格斯付两份浴资入十四号单间查账，并未洗浴。\n\n【当前假说】\n· 韦伯医生于周三下午在停用清洗间遇害致死，随后尸体借由某条尚未查明的途径（极可能与 RET-19 铁架推车有关）在闭仓前被送进干燥的四号仓库。\n\n【已排除解释】\n· 已排除死者是在公共浴室洗浴遇险；已排除术阵直接杀人（术阵仅为掩护隔音，真正致命伤为物理撞击与冷水溺毙）。"
+        },
+        {
+          "heading": "案卷 D02 · 货单、计数与停运记录（阶段一 · 第二节更新）",
+          "text": "【已观察事实】\n1. 出口货区已清点木箱共 42 只；黑石板计数牌上共有 43 个记号，横线下方画圈的第 43 号记号对应西墙侧的 RET-19 铁架推车。\n2. 代办处底账证实，霍夫曼经手的货款确实存在明显缺额，且名下牵涉十年前德国经多佛尔转运英国的旧货记录。\n3. 《暂缓放行书面通知》申请底单确认：申请人正是海因里希·韦伯本人，于周三遇险前按正规手续提交。\n\n【证人主张】\n· 布里格斯承认周日私收韦伯五英镑，周二在浴室助其查看十年前自德国转运英国的旧船单与近期缺款账目；出示周三傍晚镇上药房收据自证未返港。\n· 霍夫曼先前坚称第 43 项只是“无实物的空单”，而交班工人听闻韦伯名字后神色剧变、欲言又止。\n\n【当前假说】\n· 霍夫曼为掩盖十年前转运旧账与近期缺款，杀害了递交停航申请后前来摊牌的韦伯，并借 RET-19 铁架推车将尸体在闭仓前送入仓库，指望周四清晨装船运走。\n\n【已排除解释】\n· 已排除海港暴风雾意外停航；同时明确——布里格斯的药房收据无法覆盖周三下午时段，仍需核实，暂未自动排除。"
+        },
+        {
+          "heading": "案卷 D03 · 遗物托盘（阶段一 · 新解锁）",
+          "text": "【已观察事实】\n1. 十四号黄铜钥匙：海港街区公共浴室十四号单间钥匙。\n2. E.H. 细麻手帕：浴室老板娘埃莉诺·霍尔的店标缩写手帕。\n3. 深蓝色玻璃碎片：与停用清洗间墙侧破损灯罩断面完全拼合。\n\n【证人主张】\n· 埃莉诺·霍尔认领钥匙与手帕归属。\n\n【当前假说】\n· 钥匙与手帕串联起“周日私约—周二浴室查账”的动机线，蓝玻璃碎片则锁定了周三下午清洗间的真正案发现场。\n\n【已排除解释】\n· 已排除 E.H. 为神秘同谋者姓名缩写。"
+        },
+        {
+          "heading": "案卷 D04 · 港口现场与跨国引线（阶段一 · 新解锁）",
+          "text": "【已观察事实】\n1. 十年前（1861年）旧线：布里格斯证言指出，韦伯医生此行追查的账单涉及十年前从德国经多佛尔运往英国的一批矿粉与封存药水。\n2. 本周二傍晚：韦伯与布里格斯于浴室核对旧船单，确认两头线索接上。\n3. 本周三下午：韦伯递交《暂缓放行书面通知》；随后于西侧清洗间遇险身亡。\n4. 本周四清晨：停航通知送抵港务主管，货物被扣，掀开 RET-19 帆布暴露遗体。\n\n【证人主张】\n· 交班工人在听闻韦伯名字时神情异样，疑似目击了关键经过。\n\n【当前假说】\n· 韦伯之死直接源于他追查 1861 年巴伐利亚—伦敦跨国旧账与霍夫曼近期贪腐；下步需当面追问交班工人与霍夫曼，撬开 RET-19 入库经过及旧船单指向的德国下家。\n\n【已排除解释】\n· 暂无。"
+        }
+      ]
+    }
+  ]
+}

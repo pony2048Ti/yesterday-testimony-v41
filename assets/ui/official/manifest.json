@@ -1,0 +1,2037 @@
+{
+  "ui/official/common/bg_biaoqian": {
+    "width": 280,
+    "height": 145,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/bg_biaoqian_1": {
+    "width": 280,
+    "height": 145,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/bg_dimian": {
+    "width": 212,
+    "height": 36,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/bg_fengexian": {
+    "width": 1628,
+    "height": 1,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/common/bg_guanbi": {
+    "width": 60,
+    "height": 60,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/common/bg_heiyandi": {
+    "width": 400,
+    "height": 100,
+    "border": [
+      175,
+      0,
+      186,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/bg_hongdian": {
+    "width": 41,
+    "height": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/bg_jiantou": {
+    "width": 66,
+    "height": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/bg_kuang": {
+    "width": 380,
+    "height": 120,
+    "border": [
+      202,
+      0,
+      36,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/bg_line": {
+    "width": 85,
+    "height": 8,
+    "border": [
+      24,
+      0,
+      33,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/bg_neirongdi_3": {
+    "width": 428,
+    "height": 260,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/bg_zhixiangxian": {
+    "width": 6,
+    "height": 186,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/btn_guanbi": {
+    "width": 48,
+    "height": 48,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/close": {
+    "width": 60,
+    "height": 49,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/common_icon_lock": {
+    "width": 28,
+    "height": 36,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/common_reddot_type8": {
+    "width": 32,
+    "height": 32,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/dungeon_bg_levelarrow": {
+    "width": 44,
+    "height": 36,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/common/dungeon_map_mask": {
+    "width": 208,
+    "height": 88,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/common/dungeon_map_replay": {
+    "width": 48,
+    "height": 48,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/common/dungeon_section_arrow": {
+    "width": 36,
+    "height": 36,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/common/locked": {
+    "width": 108,
+    "height": 36,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/common/star1": {
+    "width": 56,
+    "height": 68,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/star2": {
+    "width": 56,
+    "height": 68,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_common.spriteatlas"
+  },
+  "ui/official/common/suo": {
+    "width": 40,
+    "height": 48,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_versionactivitydungeon.spriteatlas"
+  },
+  "ui/official/common/zhuxianditu_jiesuodian1_1": {
+    "width": 20,
+    "height": 20,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_btn_di01": {
+    "width": 124,
+    "height": 124,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_btn_di02": {
+    "width": 400,
+    "height": 136,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_btn_hardmode": {
+    "width": 312,
+    "height": 140,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_btn_nolmode": {
+    "width": 312,
+    "height": 140,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_btn_play": {
+    "width": 173,
+    "height": 165,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_btn_store1": {
+    "width": 100,
+    "height": 100,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_btn_task": {
+    "width": 140,
+    "height": 140,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_difficultbg1": {
+    "width": 524,
+    "height": 72,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_img_di_1": {
+    "width": 988,
+    "height": 264,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_dungeon"
+  },
+  "ui/official/dungeon/v4a1_dungeon_nomodetbg1": {
+    "width": 524,
+    "height": 72,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_panel_btn": {
+    "width": 464,
+    "height": 96,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_paneltitlebg01": {
+    "width": 552,
+    "height": 176,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_paneltitlebg02": {
+    "width": 272,
+    "height": 112,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_startbtn": {
+    "width": 580,
+    "height": 104,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_startbtnhard": {
+    "width": 580,
+    "height": 104,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_startbtnlock": {
+    "width": 580,
+    "height": 104,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_task_icon": {
+    "width": 76,
+    "height": 84,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/dungeon/v4a1_dungeon_title_di_3": {
+    "width": 428,
+    "height": 112,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_dungeon.spriteatlas"
+  },
+  "ui/official/enter/enterview_endbtn": {
+    "width": 484,
+    "height": 139,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/lockedbtn": {
+    "width": 484,
+    "height": 140,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_achievement": {
+    "width": 200,
+    "height": 68,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_dec1": {
+    "width": 1244,
+    "height": 131,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_dec2": {
+    "width": 392,
+    "height": 424,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_decline1": {
+    "width": 160,
+    "height": 820,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_decline2": {
+    "width": 1124,
+    "height": 128,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_decline3": {
+    "width": 496,
+    "height": 192,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_fullbg": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_itemtitleselected": {
+    "width": 372,
+    "height": 168,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_listitembg": {
+    "width": 284,
+    "height": 120,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_mask": {
+    "width": 843,
+    "height": 948,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_mask02": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_playbtn": {
+    "width": 200,
+    "height": 68,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_startbtn": {
+    "width": 484,
+    "height": 140,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_store_fullbg": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_store_title": {
+    "width": 584,
+    "height": 260,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_store_title01": {
+    "width": 1196,
+    "height": 64,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_store_title02": {
+    "width": 1196,
+    "height": 64,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_store_title03": {
+    "width": 1196,
+    "height": 64,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_storebg": {
+    "width": 296,
+    "height": 120,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_claimallbg": {
+    "width": 1136,
+    "height": 152,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_claimallbtnbg": {
+    "width": 124,
+    "height": 124,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_claimbg": {
+    "width": 1136,
+    "height": 152,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_claimbtnbg": {
+    "width": 176,
+    "height": 176,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_fullbg": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_task_quan": {
+    "width": 192,
+    "height": 124,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_star01": {
+    "width": 24,
+    "height": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_star02": {
+    "width": 32,
+    "height": 32,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_timebg": {
+    "width": 380,
+    "height": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_timebg2": {
+    "width": 320,
+    "height": 40,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_mainactivity.spriteatlas"
+  },
+  "ui/official/enter/v4a1_enterview_task_title": {
+    "width": 628,
+    "height": 260,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_mainactivity_singlebg"
+  },
+  "ui/official/enter/v4a1_enterview_title": {
+    "width": 708,
+    "height": 292,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_mainactivity_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_answer_fullbg": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_answerfail": {
+    "width": 597,
+    "height": 88,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_answernormal": {
+    "width": 597,
+    "height": 88,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_answersucc": {
+    "width": 597,
+    "height": 88,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_arrow": {
+    "width": 28,
+    "height": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_btn_1": {
+    "width": 472,
+    "height": 120,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_btn_2": {
+    "width": 472,
+    "height": 120,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_btn_3": {
+    "width": 472,
+    "height": 144,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_btn_4": {
+    "width": 468,
+    "height": 112,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_btn_5": {
+    "width": 469,
+    "height": 117,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_cardadd": {
+    "width": 324,
+    "height": 432,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_carddec": {
+    "width": 236,
+    "height": 320,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_carddec2": {
+    "width": 222,
+    "height": 304,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_carddesk": {
+    "width": 392,
+    "height": 468,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_clue_btncheck": {
+    "width": 82,
+    "height": 80,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_clue_fullbg": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_clue_imgfinish": {
+    "width": 450,
+    "height": 145,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_clue_lockbg": {
+    "width": 488,
+    "height": 701,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_clue_title": {
+    "width": 448,
+    "height": 204,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_clue_unlockbg": {
+    "width": 552,
+    "height": 728,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_cluedec_1": {
+    "width": 156,
+    "height": 140,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_cluedec_2": {
+    "width": 216,
+    "height": 60,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_cluedec_5": {
+    "width": 68,
+    "height": 52,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_daybg": {
+    "width": 648,
+    "height": 70,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_dayselect": {
+    "width": 172,
+    "height": 70,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_descbg": {
+    "width": 676,
+    "height": 420,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_entericon": {
+    "width": 184,
+    "height": 164,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_failicon": {
+    "width": 75,
+    "height": 55,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_finish": {
+    "width": 580,
+    "height": 216,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_finishicon": {
+    "width": 68,
+    "height": 60,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_fullbg": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_icon_arrow": {
+    "width": 52,
+    "height": 92,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_icon_arrow2": {
+    "width": 24,
+    "height": 20,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_icon_arrow3": {
+    "width": 88,
+    "height": 116,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_icon_book": {
+    "width": 44,
+    "height": 36,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_icon_close": {
+    "width": 56,
+    "height": 56,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_infobg": {
+    "width": 700,
+    "height": 956,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_leftbg": {
+    "width": 1360,
+    "height": 1000,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_line": {
+    "width": 554,
+    "height": 1,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_line_1": {
+    "width": 572,
+    "height": 108,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_line_2": {
+    "width": 256,
+    "height": 64,
+    "border": [
+      134,
+      0,
+      101,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_line_3": {
+    "width": 576,
+    "height": 32,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_line_4": {
+    "width": 244,
+    "height": 72,
+    "border": [
+      121,
+      0,
+      103,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_line_5": {
+    "width": 592,
+    "height": 44,
+    "border": [
+      274,
+      0,
+      281,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_line_6": {
+    "width": 4,
+    "height": 784,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_line_7": {
+    "width": 160,
+    "height": 84,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_main_btn1": {
+    "width": 539,
+    "height": 248,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_main_btn2": {
+    "width": 394,
+    "height": 193,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_main_decbg": {
+    "width": 788,
+    "height": 118,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_main_fullbg": {
+    "width": 2592,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_main_logo": {
+    "width": 916,
+    "height": 344,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_namebg": {
+    "width": 228,
+    "height": 16,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_numbg": {
+    "width": 52,
+    "height": 48,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop1": {
+    "width": 224,
+    "height": 180,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop1_glow": {
+    "width": 268,
+    "height": 228,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop2": {
+    "width": 476,
+    "height": 468,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop2_glow": {
+    "width": 524,
+    "height": 516,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop3": {
+    "width": 52,
+    "height": 24,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop3_glow": {
+    "width": 100,
+    "height": 72,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop4": {
+    "width": 116,
+    "height": 192,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop4_glow": {
+    "width": 164,
+    "height": 236,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop5": {
+    "width": 828,
+    "height": 88,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop5_glow": {
+    "width": 876,
+    "height": 136,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop6": {
+    "width": 124,
+    "height": 164,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_prop6_glow": {
+    "width": 172,
+    "height": 212,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_quan2": {
+    "width": 319,
+    "height": 245,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_arrow1": {
+    "width": 33,
+    "height": 32,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_arrow2": {
+    "width": 32,
+    "height": 31,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_book": {
+    "width": 1364,
+    "height": 1072,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_report_btnconfirm": {
+    "width": 469,
+    "height": 142,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_finish": {
+    "width": 450,
+    "height": 145,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_gou": {
+    "width": 68,
+    "height": 51,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_line": {
+    "width": 547,
+    "height": 48,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_progress1": {
+    "width": 391,
+    "height": 44,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_progress2": {
+    "width": 391,
+    "height": 44,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_rolebg": {
+    "width": 127,
+    "height": 128,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_rolebg2": {
+    "width": 123,
+    "height": 119,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_rolebg3": {
+    "width": 172,
+    "height": 225,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_roleselect": {
+    "width": 240,
+    "height": 291,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_select": {
+    "width": 169,
+    "height": 74,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_select2": {
+    "width": 104,
+    "height": 94,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_textmask1": {
+    "width": 161,
+    "height": 60,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_textmask3": {
+    "width": 285,
+    "height": 66,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_textmask4": {
+    "width": 166,
+    "height": 54,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_textmask5": {
+    "width": 171,
+    "height": 47,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_textmask6": {
+    "width": 278,
+    "height": 66,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_report_titlebg": {
+    "width": 340,
+    "height": 87,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_rightbg": {
+    "width": 712,
+    "height": 748,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_rightmask": {
+    "width": 976,
+    "height": 1080,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_roleframe": {
+    "width": 488,
+    "height": 336,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_select": {
+    "width": 332,
+    "height": 352,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_succicon": {
+    "width": 96,
+    "height": 75,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_tab_0": {
+    "width": 420,
+    "height": 68,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_tab_1": {
+    "width": 420,
+    "height": 68,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_tab_2": {
+    "width": 396,
+    "height": 92,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_tab_3": {
+    "width": 396,
+    "height": 92,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_tabselect": {
+    "width": 500,
+    "height": 116,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_talkbg": {
+    "width": 469,
+    "height": 168,
+    "border": [
+      0,
+      67,
+      0,
+      99
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_tipbg": {
+    "width": 664,
+    "height": 144,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_tipsbg": {
+    "width": 1248,
+    "height": 720,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg/v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_tipsicon": {
+    "width": 116,
+    "height": 112,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_title": {
+    "width": 640,
+    "height": 212,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_title_1": {
+    "width": 324,
+    "height": 148,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_title_2": {
+    "width": 308,
+    "height": 92,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_title_3": {
+    "width": 336,
+    "height": 180,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "singlebg_lang/txt_v4a1_investigation_singlebg"
+  },
+  "ui/official/investigation/v4a1_investigation_titlebg": {
+    "width": 388,
+    "height": 104,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_titlebg2": {
+    "width": 540,
+    "height": 184,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_titlebg3": {
+    "width": 340,
+    "height": 88,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation_2.spriteatlas"
+  },
+  "ui/official/investigation/v4a1_investigation_txtbg": {
+    "width": 112,
+    "height": 48,
+    "border": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bundle": "atlas/ui_v4a1_investigation.spriteatlas"
+  }
+}

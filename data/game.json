@@ -1,0 +1,691 @@
+{
+  "title": "昨日的证词",
+  "subtitle": "重返未来：1999 · 4.1《亚特兰蒂斯谋杀案》非官方同人续作",
+  "epigraph": "一封来自森林的信，几颗来自伦敦的糖，\n被岁月装进不同的信封，寄往同一间侦探事务所。\n请拆开它们，趁落款尚可辨认。",
+  "coverImage": "stage/cover_yesterday_testimony",
+  "hubBgm": "bgm/theme_4_1",
+  "mapBgm": "bgm/mysteriousplanned",
+  "bgmMeta": {
+    "bgm/calm": {
+      "title": "Yesterday, Today, Tomorrow",
+      "subtitle": "维多利亚列车 · 启程闲谈"
+    },
+    "bgm/xuanyi_4_1": {
+      "title": "Sweets & Suspense",
+      "subtitle": "脑内噪音 · 瓶瓶罐罐与谜题之王"
+    },
+    "bgm/heitonghua_4_1": {
+      "title": "From the Forest Grim",
+      "subtitle": "佩施塔主题 · 斯佩萨特旧账"
+    },
+    "bgm/theme_4_1": {
+      "title": "A Death at Romenel Manor",
+      "subtitle": "雾锁多佛尔 · 停航奇案"
+    },
+    "bgm/strangecrime": {
+      "title": "The Great Murder Mystery",
+      "subtitle": "红砖四号仓 · 现场勘查"
+    },
+    "bgm/chessgame_vsyou": {
+      "title": "Chess Game",
+      "subtitle": "42+1 计数牌 · 棋局初露"
+    },
+    "bgm/narrate_1_5": {
+      "title": "Intermission",
+      "subtitle": "雾巷寻证 · 海港公共浴室"
+    },
+    "bgm/mystery_1_7": {
+      "title": "Thoughts of Atonality",
+      "subtitle": "停用清洗间 · 蓝玻璃拼合"
+    },
+    "bgm/darkhumor": {
+      "title": "Black Humor",
+      "subtitle": "脑内乌龙 · 术阵猜想"
+    },
+    "bgm/confusion": {
+      "title": "Confusion",
+      "subtitle": "冷水迷局 · 密室疑云"
+    },
+    "bgm/serious": {
+      "title": "Serious",
+      "subtitle": "货棚审讯 · 十年旧账线"
+    },
+    "bgm/thememusic_112bpm4_4": {
+      "title": "The Theft of the Rimet Cup",
+      "subtitle": "死者的回马枪 · 收网前夜"
+    },
+    "bgm/mysteriousplanned": {
+      "title": "Goodnight, Ravenheart",
+      "subtitle": "迷雾暗流"
+    },
+    "bgm/confrontation": {
+      "title": "Confrontation",
+      "subtitle": "对峙与真相逼近"
+    }
+  },
+  "stages": [
+    {
+      "id": "stage1",
+      "code": "STAGE I",
+      "title": "阶段一 · 岸上来客",
+      "subtitle": "伦敦 → 多佛尔港口（第 1–3 节）",
+      "unlocked": true,
+      "comingSoon": false,
+      "mapBg": "map/v4a1_m_s08_hhdt_day",
+      "worldSize": {
+        "width": 4800,
+        "height": 1440
+      },
+      "routePaths": [
+        {
+          "from": "ch01",
+          "to": "ch02"
+        },
+        {
+          "from": "ch02",
+          "to": "ch03"
+        }
+      ]
+    },
+    {
+      "id": "stage2",
+      "code": "STAGE II",
+      "title": "阶段二 · 莱茵河上的旧单据",
+      "subtitle": "欧陆中转站（第 4–7 节）",
+      "unlocked": false,
+      "comingSoon": true,
+      "mapBg": "stage/scene_02_dover_pier",
+      "worldSize": {
+        "width": 2400,
+        "height": 1350
+      }
+    },
+    {
+      "id": "stage3",
+      "code": "STAGE III",
+      "title": "阶段三 · 斯佩萨特的灰烬",
+      "subtitle": "美因河畔故乡外围（第 8–12 节）",
+      "unlocked": false,
+      "comingSoon": true,
+      "mapBg": "stage/scene_02_dover_pier",
+      "worldSize": {
+        "width": 2400,
+        "height": 1350
+      }
+    },
+    {
+      "id": "stage4",
+      "code": "STAGE IV",
+      "title": "阶段四 · 没有落款的信",
+      "subtitle": "跨国共谋另一端（第 13–16 节）",
+      "unlocked": false,
+      "comingSoon": true,
+      "mapBg": "stage/scene_02_dover_pier",
+      "worldSize": {
+        "width": 2400,
+        "height": 1350
+      }
+    },
+    {
+      "id": "stage5",
+      "code": "STAGE V",
+      "title": "阶段五 · 昨日的证词",
+      "subtitle": "文特塔尔庄园与公堂终审（第 17–20 节）",
+      "unlocked": false,
+      "comingSoon": true,
+      "mapBg": "stage/scene_02_dover_pier",
+      "worldSize": {
+        "width": 2400,
+        "height": 1350
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "code": "01",
+      "epCode": "EP · 01",
+      "title": "没有返程票的旅客",
+      "subtitle": "倘若搭错了船，旅费由谁来付？",
+      "summary": "伦敦南下多佛尔的蒸汽列车上，一万英镑的旧案委托悄然启程。雾锁码头、渡轮停航，红砖四号仓库掀开帆布后，一名浑身湿透的德国医生静卧在干燥仓房之中。",
+      "stage": "stage1",
+      "playable": true,
+      "comingSoon": false,
+      "dataPath": "data/chapters/ch01.json",
+      "previewImage": "stage/scene_01_train",
+      "mapBg": "map/v4a1_m_s08_hhdt_day",
+      "locationSummary": "伦敦火车站 → 多佛尔东码头栈桥 → 红砖四号仓库",
+      "pos": {
+        "x": 26,
+        "y": 54
+      },
+      "prereqChapters": [],
+      "unlockTrails": [
+        "p01",
+        "p02"
+      ],
+      "unlockDossiers": [
+        "d01",
+        "d02"
+      ],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch02",
+      "code": "02",
+      "epCode": "EP · 02",
+      "title": "十四号钥匙",
+      "subtitle": "调查费用：浴资两份，手帕另计。",
+      "summary": "循着十四号黄铜钥匙与“E.H.”细麻手帕，两人走进海港街区公共浴室与西侧停用清洗间。碎片拼合之时，一段被隐瞒的争执与停航申请逐渐浮出水面。",
+      "stage": "stage1",
+      "playable": true,
+      "comingSoon": false,
+      "dataPath": "data/chapters/ch02.json",
+      "previewImage": "stage/scene_04_bathhouse",
+      "mapBg": "map/v4a1_m_s08_hhdt_day",
+      "locationSummary": "海港街区公共浴室 → 东港西侧租用清洗间 → 红砖四号仓库",
+      "pos": {
+        "x": 54,
+        "y": 42
+      },
+      "prereqChapters": [
+        "ch01"
+      ],
+      "unlockTrails": [
+        "p03",
+        "p04"
+      ],
+      "unlockDossiers": [
+        "d01",
+        "d02",
+        "d03",
+        "d04"
+      ],
+      "unlockDeductions": [
+        "q1"
+      ]
+    },
+    {
+      "id": "ch03",
+      "code": "03",
+      "epCode": "EP · 03",
+      "title": "第四十三件货",
+      "subtitle": "港口案收网（连载筹备中）",
+      "summary": "结合交班工人证词与搬运推车流程，在仓库当面戳穿霍夫曼谎言，撬出十年前经多佛尔运往德国与伦敦的旧账中枢坐标。",
+      "stage": "stage1",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_03_warehouse",
+      "mapBg": "map/v4a1_m_s08_hhdt_day",
+      "locationSummary": "多佛尔·红砖四号仓库 → 跨峡渡轮泊位",
+      "pos": {
+        "x": 76,
+        "y": 58
+      },
+      "prereqChapters": [
+        "ch02"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch04",
+      "code": "04",
+      "epCode": "EP · 04",
+      "title": "莱茵河上的旧单据 · 序",
+      "subtitle": "阶段二筹备中",
+      "summary": "渡海抵达欧陆中转站，顺着韦伯遗留线索追查当年封存药水工坊。",
+      "stage": "stage2",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "莱茵河畔 · 中转商行",
+      "pos": {
+        "x": 20,
+        "y": 50
+      },
+      "prereqChapters": [
+        "ch03"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch05",
+      "code": "05",
+      "epCode": "EP · 05",
+      "title": "不腐的试剂",
+      "subtitle": "阶段二筹备中",
+      "summary": "持久封存药水的配方与商行灭口案初现端倪。",
+      "stage": "stage2",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "法兰克福 · 旧药剂工坊",
+      "pos": {
+        "x": 40,
+        "y": 40
+      },
+      "prereqChapters": [
+        "ch04"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch06",
+      "code": "06",
+      "epCode": "EP · 06",
+      "title": "含毒糖料与旧汇票",
+      "subtitle": "阶段二筹备中",
+      "summary": "1861 年发往伦敦东区的货物单据浮现，勾连伊芙琳的东区旧创。",
+      "stage": "stage2",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "法兰克福 · 账房档案室",
+      "pos": {
+        "x": 60,
+        "y": 55
+      },
+      "prereqChapters": [
+        "ch05"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch07",
+      "code": "07",
+      "epCode": "EP · 07",
+      "title": "工坊对质",
+      "subtitle": "阶段二筹备中",
+      "summary": "取得继母当年采购毒物与跨国汇款的原始凭证，启程前往巴伐利亚。",
+      "stage": "stage2",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "莱茵河渡口 → 美因河谷",
+      "pos": {
+        "x": 80,
+        "y": 44
+      },
+      "prereqChapters": [
+        "ch06"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch08",
+      "code": "08",
+      "epCode": "EP · 08",
+      "title": "斯佩萨特林缘",
+      "subtitle": "阶段三筹备中",
+      "summary": "佩施塔以“已死之人”身份重返故乡林区外围。",
+      "stage": "stage3",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "美因河畔 · 斯佩萨特林区",
+      "pos": {
+        "x": 18,
+        "y": 52
+      },
+      "prereqChapters": [
+        "ch07"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch09",
+      "code": "09",
+      "epCode": "EP · 09",
+      "title": "眼形刺青",
+      "subtitle": "阶段三筹备中",
+      "summary": "重逢两年前救下佩施塔的老猎人舒尔茨，追索林中失踪案。",
+      "stage": "stage3",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "林区猎屋",
+      "pos": {
+        "x": 34,
+        "y": 42
+      },
+      "prereqChapters": [
+        "ch08"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch10",
+      "code": "10",
+      "epCode": "EP · 10",
+      "title": "炭窑旧事",
+      "subtitle": "阶段三筹备中",
+      "summary": "遇见童年炭窑玩伴芭芭拉，拼合十年前逃亡夜的证词碎片。",
+      "stage": "stage3",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "森林炭窑遗址",
+      "pos": {
+        "x": 50,
+        "y": 56
+      },
+      "prereqChapters": [
+        "ch09"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch11",
+      "code": "11",
+      "epCode": "EP · 11",
+      "title": "修道院的灯影",
+      "subtitle": "阶段三筹备中",
+      "summary": "探寻老女仆安娜的去向与被藏匿十年的证物。",
+      "stage": "stage3",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "林边修道院",
+      "pos": {
+        "x": 66,
+        "y": 44
+      },
+      "prereqChapters": [
+        "ch10"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch12",
+      "code": "12",
+      "epCode": "EP · 12",
+      "title": "灰烬下的证言",
+      "subtitle": "阶段三筹备中",
+      "summary": "厘清 1861 年母亲林中遇害的真凶与执行过程。",
+      "stage": "stage3",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "斯佩萨特林间空地",
+      "pos": {
+        "x": 82,
+        "y": 52
+      },
+      "prereqChapters": [
+        "ch11"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch13",
+      "code": "13",
+      "epCode": "EP · 13",
+      "title": "没有落款的信",
+      "subtitle": "阶段四筹备中",
+      "summary": "追查当年承接跨国暗杀的剩余势力与洗白渠道。",
+      "stage": "stage4",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "维尔茨堡 · 旅馆暗巷",
+      "pos": {
+        "x": 20,
+        "y": 50
+      },
+      "prereqChapters": [
+        "ch12"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch14",
+      "code": "14",
+      "epCode": "EP · 14",
+      "title": "糖浆井的回声",
+      "subtitle": "阶段四筹备中",
+      "summary": "相似的受害现场触发伊芙琳过载回忆，往事与现案彻底交汇。",
+      "stage": "stage4",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "旧仓储作坊",
+      "pos": {
+        "x": 40,
+        "y": 40
+      },
+      "prereqChapters": [
+        "ch13"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch15",
+      "code": "15",
+      "epCode": "EP · 15",
+      "title": "铁腹之争",
+      "subtitle": "阶段四筹备中",
+      "summary": "思维显微镜过载与谜题之王的最后争夺，佩施塔冷静守住证据链。",
+      "stage": "stage4",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "深夜旅舍",
+      "pos": {
+        "x": 60,
+        "y": 56
+      },
+      "prereqChapters": [
+        "ch14"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch16",
+      "code": "16",
+      "epCode": "EP · 16",
+      "title": "最后一封回信",
+      "subtitle": "阶段四筹备中",
+      "summary": "斩断暗杀共谋的最后一环，拿到指向庄园核心的传唤凭据。",
+      "stage": "stage4",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "市政法院书库",
+      "pos": {
+        "x": 80,
+        "y": 46
+      },
+      "prereqChapters": [
+        "ch15"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch17",
+      "code": "17",
+      "epCode": "EP · 17",
+      "title": "归来的亡灵",
+      "subtitle": "阶段五筹备中",
+      "summary": "重返文特塔尔庄园，在继承权风波中现身。",
+      "stage": "stage5",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "文特塔尔庄园 · 大门",
+      "pos": {
+        "x": 20,
+        "y": 52
+      },
+      "prereqChapters": [
+        "ch16"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch18",
+      "code": "18",
+      "epCode": "EP · 18",
+      "title": "鸽血苹果",
+      "subtitle": "阶段五筹备中",
+      "summary": "破除最后一道伪局，将十年未腐的鸽血毒苹果摆上桌面。",
+      "stage": "stage5",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "文特塔尔庄园 · 宴会厅",
+      "pos": {
+        "x": 40,
+        "y": 40
+      },
+      "prereqChapters": [
+        "ch17"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch19",
+      "code": "19",
+      "epCode": "EP · 19",
+      "title": "公开审理",
+      "subtitle": "阶段五筹备中",
+      "summary": "人证与跨国物证交汇，当众揭穿文特塔尔夫人与男爵的罪责。",
+      "stage": "stage5",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "巴伐利亚公开法庭",
+      "pos": {
+        "x": 62,
+        "y": 54
+      },
+      "prereqChapters": [
+        "ch18"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    },
+    {
+      "id": "ch20",
+      "code": "20",
+      "epCode": "EP · 20",
+      "title": "昨日的证词",
+      "subtitle": "阶段五筹备中",
+      "summary": "判决落下，尘埃散尽。赶在三个月之约期满前，两人启程返回伦敦。",
+      "stage": "stage5",
+      "playable": false,
+      "comingSoon": true,
+      "previewImage": "stage/scene_02_dover_pier",
+      "locationSummary": "返程列车 · 往伦敦",
+      "pos": {
+        "x": 82,
+        "y": 46
+      },
+      "prereqChapters": [
+        "ch19"
+      ],
+      "unlockTrails": [],
+      "unlockDossiers": [],
+      "unlockDeductions": []
+    }
+  ],
+  "mapPins": [
+    {
+      "id": "pin_p01",
+      "stage": "stage1",
+      "kind": "trail",
+      "targetId": "p01",
+      "code": "P01",
+      "label": "一便士的新闻",
+      "unlockAfterChapter": "ch01",
+      "pos": {
+        "x": 35,
+        "y": 69
+      }
+    },
+    {
+      "id": "pin_p02",
+      "stage": "stage1",
+      "kind": "trail",
+      "targetId": "p02",
+      "code": "P02",
+      "label": "两位制帽匠",
+      "unlockAfterChapter": "ch01",
+      "pos": {
+        "x": 18,
+        "y": 40
+      }
+    },
+    {
+      "id": "pin_p03",
+      "stage": "stage1",
+      "kind": "trail",
+      "targetId": "p03",
+      "code": "P03",
+      "label": "E.H.",
+      "unlockAfterChapter": "ch02",
+      "pos": {
+        "x": 46,
+        "y": 29
+      }
+    },
+    {
+      "id": "pin_p04",
+      "stage": "stage1",
+      "kind": "trail",
+      "targetId": "p04",
+      "code": "P04",
+      "label": "三块玻璃",
+      "unlockAfterChapter": "ch02",
+      "pos": {
+        "x": 65,
+        "y": 31
+      }
+    },
+    {
+      "id": "pin_q1",
+      "stage": "stage1",
+      "kind": "deduction",
+      "targetId": "q1",
+      "code": "Q1",
+      "label": "第四十三项记号",
+      "unlockAfterChapter": "ch02",
+      "pos": {
+        "x": 64,
+        "y": 63
+      }
+    }
+  ]
+}
